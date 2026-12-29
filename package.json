@@ -1,0 +1,13 @@
+{
+  "name": "fintrack",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "concurrently -k -n web,api -c blue,green \"npm run dev --workspace @fintrack/web\" \"npm run dev --workspace @fintrack/api\"",
+    "build": "npm run build --workspace @fintrack/api && npm run build --workspace @fintrack/web",
+    "start": "concurrently -k -n web,api -c blue,green \"npm run start --workspace @fintrack/web\" \"npm run start --workspace @fintrack/api\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
