@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root { --ink: #18221f; --muted: #75817b; --line: #e6ebe7; --paper: #f8faf8; --green: #166b4a; --green-dark: #0f5138; --mint: #e7f3ed; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'DM Sans', sans-serif; }
+button, input, select { font: inherit; }
+.shell { max-width: 980px; margin: 0 auto; padding: 30px 28px 54px; }
+.topbar { display: flex; align-items: center; justify-content: space-between; height: 44px; }
+.brand { font-family: Manrope, sans-serif; font-size: 23px; font-weight: 800; letter-spacing: -1.2px; text-decoration: none; color: var(--ink); }.brand span { color: var(--green); }
+.quiet-button { background: transparent; color: var(--muted); padding: 9px 12px; border: 1px solid var(--line); }
+.intro { margin: 69px 0 38px; max-width: 670px; }.eyebrow { margin: 0 0 12px; color: var(--green); font-size: 11px; font-weight: 700; letter-spacing: 1.5px; }
+h1, h2, h3, p { margin-top: 0; }h1 { margin-bottom: 12px; font: 800 clamp(34px, 5vw, 52px)/1.1 Manrope, sans-serif; letter-spacing: -2.3px; }h2 { margin-bottom: 22px; font: 700 20px Manrope, sans-serif; letter-spacing: -.5px; }h3 { margin: 0 0 5px; font-size: 15px; }.muted { color: var(--muted); line-height: 1.6; }
+.card { background: white; border: 1px solid var(--line); border-radius: 14px; padding: 27px; box-shadow: 0 8px 28px #213a2e08; }.auth-card { max-width: 500px; }
+.form-grid { display: grid; gap: 17px; }.form-grid label { display: grid; gap: 8px; color: #4d5c54; font-size: 13px; font-weight: 600; }.field-row { display: grid; grid-template-columns: 1fr 1.35fr; gap: 14px; }
+input, select { width: 100%; height: 44px; border: 1px solid #dce4de; border-radius: 7px; background: white; padding: 0 12px; color: var(--ink); outline: none; }input:focus, select:focus { border-color: #4a9674; box-shadow: 0 0 0 3px #166b4a14; }
+button { min-height: 44px; border: 0; border-radius: 7px; padding: 0 18px; color: white; background: var(--green); font-weight: 700; cursor: pointer; }button:hover { background: var(--green-dark); }button:disabled { opacity: .55; cursor: wait; }.secondary { background: var(--mint); color: var(--green-dark); }.secondary:hover { background: #d9ece1; }.button-row { display: flex; gap: 10px; margin-top: 2px; }
+.workspace { display: grid; gap: 22px; }.section-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: -8px; }.section-heading h2 { margin: 0; }.currency-chip { background: var(--mint); color: var(--green-dark); border-radius: 99px; padding: 7px 12px; font-size: 12px; font-weight: 700; }
+.account-list { overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: white; }.account { display: flex; justify-content: space-between; align-items: center; padding: 18px 20px; border-bottom: 1px solid var(--line); }.account:last-child { border-bottom: 0; }.account > div { display: flex; gap: 13px; align-items: center; }.account p { color: var(--muted); font-size: 12px; margin: 0; }.account strong { font: 700 16px Manrope, sans-serif; }.account-icon { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; color: var(--green); background: var(--mint); font-size: 18px; }
+.empty-state { text-align: center; padding: 34px 20px; border: 1px dashed #cfdad2; border-radius: 12px; background: #fcfdfc; }.empty-state > span { color: var(--green); font-size: 28px; }.empty-state h3 { margin: 8px 0; }.empty-state p { max-width: 360px; margin: 0 auto; color: var(--muted); font-size: 13px; line-height: 1.5; }.account-form { max-width: 650px; }.hint { margin: -5px 0 0; color: var(--muted); font-size: 12px; }
+.message { margin: -18px 0 22px; padding: 12px 14px; border-radius: 8px; font-size: 13px; }.error { background: #fff1ee; color: #943b29; }.success { background: var(--mint); color: var(--green-dark); }
+footer { margin-top: 48px; color: #909a94; font-size: 12px; }
+@media(max-width: 600px) { .shell { padding: 22px 17px 40px; }.intro { margin: 50px 0 30px; }.card { padding: 21px; }.field-row { grid-template-columns: 1fr; }.account { align-items: flex-start; gap: 12px; }.account strong { font-size: 13px; white-space: nowrap; }.button-row { flex-direction: column; } }
